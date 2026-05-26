@@ -2,7 +2,6 @@
 
 ## Tools Used
 - SQL
-- Power BI
 - Excel
 
 ## Business Problems Solved
