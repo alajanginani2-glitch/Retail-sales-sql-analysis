@@ -16,7 +16,6 @@
 - GROUP BY
 - ORDER BY
 - Aggregate Functions
-- CASE Statements
 - WHERE Filtering
 
 ## Key Insights
